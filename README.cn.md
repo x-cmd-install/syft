@@ -47,7 +47,7 @@ x install syft
 
 ## 流行度
 
-- **Star**: 10,026 · **Fork**: 1,107 · **开放 issue**: 1,674 · **贡献者**: 306
+- **Star**: 10,027 · **Fork**: 1,109 · **开放 issue**: 1,674 · **贡献者**: 306
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install syft
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 43 | 62 | 6 | 37 | 52 |
-| last60d | 2026-10-06 | 6 | 104 | 104 | 10 | 65 | 117 |
-| 90d | 2026-09-06 | 8 | 188 | 120 | 19 | 75 | 205 |
-| last180d | 2026-06-08 | 14 | 343 | 163 | 53 | 106 | 370 |
-| 360d | 2025-12-10 | 29 | 594 | 195 | 119 | 146 | 605 |
-| last720d | 2024-12-15 | 55 | 1192 | 215 | 226 | 256 | 1212 |
+| 30d | 2026-11-06 | 2 | 36 | 62 | 5 | 36 | 0 |
+| last60d | 2026-10-07 | 5 | 102 | 101 | 10 | 65 | 0 |
+| 90d | 2026-09-07 | 8 | 186 | 119 | 19 | 75 | 0 |
+| last180d | 2026-06-09 | 14 | 343 | 163 | 53 | 106 | 0 |
+| 360d | 2025-12-11 | 29 | 593 | 195 | 118 | 146 | 0 |
+| last720d | 2024-12-16 | 55 | 1188 | 215 | 225 | 255 | 1212 |
 
 ## Release 资产
 
@@ -99,6 +99,21 @@ x install syft
 | [syft_1.57.2_windows_arm64.sbom](https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_windows_arm64.sbom) | 282.5 KiB | `native/win/arm64` |
 | [syft_1.57.2_windows_arm64.zip](https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_windows_arm64.zip) | 26.0 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/syft) 上共有 **92** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**52** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.57.2` | ✅ latest |
+| Debian 14 | `1.57.2` | ✅ latest |
+| Arch | `1.57.2` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `1.57.2` | ✅ latest |
+| Void | `1.42.2` | ⚠️ outdated |
+| Alpine edge | `1.57.2` | ✅ latest |
+| openSUSE Tumbleweed | `1.57.2` | ✅ latest |
+
 ## 改进这些数据
 
 syft 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `syft` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +123,4 @@ syft 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:21:44Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:32:56Z._

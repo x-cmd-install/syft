@@ -1,34 +1,10 @@
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: syft
+- repo: chocolatey
   binname: syft
-  visiblename: syft
-  version: 1.55.0
-  origversion: 1.55.0-1
-  status: outdated
-  summary: CLI tool and library for generating a Software Bill of Materials from container images and filesystems
-  licenses:
-    - Apache-2.0
-- repo: homebrew
-  srcname: syft
-  visiblename: syft
-  version: HEAD
+  visiblename: Syft
+  version: 1.57.2
   origversion: null
-  status: rolling
-  summary: CLI for generating a Software Bill of Materials from container images
-- repo: alpine_3_17
-  subrepo: community
-  srcname: syft
-  binname: syft
-  visiblename: syft
-  version: 0.77.0
-  origversion: 0.77.0-r1
-  status: outdated
-  summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
+  status: newest
+  summary: A CLI tool and Go library for generating a Software Bill of Materials (SBOM) from container images and filesystems.
 - repo: alpine_3_18
   subrepo: community
   srcname: syft
@@ -142,6 +118,299 @@
   origversion: 1.4.1-r2
   status: outdated
   summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: syft
+  binname: syft-bash-completion
+  visiblename: syft-bash-completion
+  version: 1.4.1
+  origversion: 1.4.1-r2
+  status: outdated
+  summary: Bash completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: syft
+  binname: syft-fish-completion
+  visiblename: syft-fish-completion
+  version: 1.4.1
+  origversion: 1.4.1-r2
+  status: outdated
+  summary: Fish completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: syft
+  binname: syft-zsh-completion
+  visiblename: syft-zsh-completion
+  version: 1.4.1
+  origversion: 1.4.1-r2
+  status: outdated
+  summary: Zsh completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: syft
+  binname: syft
+  visiblename: syft
+  version: 1.19.0
+  origversion: 1.19.0-r5
+  status: outdated
+  summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: syft
+  binname: syft-bash-completion
+  visiblename: syft-bash-completion
+  version: 1.19.0
+  origversion: 1.19.0-r5
+  status: outdated
+  summary: Bash completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: syft
+  binname: syft-fish-completion
+  visiblename: syft-fish-completion
+  version: 1.19.0
+  origversion: 1.19.0-r5
+  status: outdated
+  summary: Fish completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: syft
+  binname: syft-zsh-completion
+  visiblename: syft-zsh-completion
+  version: 1.19.0
+  origversion: 1.19.0-r5
+  status: outdated
+  summary: Zsh completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: syft
+  binname: syft
+  visiblename: syft
+  version: 1.31.0
+  origversion: 1.31.0-r4
+  status: outdated
+  summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: syft
+  binname: syft-bash-completion
+  visiblename: syft-bash-completion
+  version: 1.31.0
+  origversion: 1.31.0-r4
+  status: outdated
+  summary: Bash completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: syft
+  binname: syft-fish-completion
+  visiblename: syft-fish-completion
+  version: 1.31.0
+  origversion: 1.31.0-r4
+  status: outdated
+  summary: Fish completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: syft
+  binname: syft-zsh-completion
+  visiblename: syft-zsh-completion
+  version: 1.31.0
+  origversion: 1.31.0-r4
+  status: outdated
+  summary: Zsh completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: syft
+  binname: syft
+  visiblename: syft
+  version: 1.38.0
+  origversion: 1.38.0-r6
+  status: outdated
+  summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: homebrew
+  srcname: syft
+  visiblename: syft
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: CLI for generating a Software Bill of Materials from container images
+- repo: alpine_3_23
+  subrepo: community
+  srcname: syft
+  binname: syft-bash-completion
+  visiblename: syft-bash-completion
+  version: 1.38.0
+  origversion: 1.38.0-r6
+  status: outdated
+  summary: Bash completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: syft
+  binname: syft-fish-completion
+  visiblename: syft-fish-completion
+  version: 1.38.0
+  origversion: 1.38.0-r6
+  status: outdated
+  summary: Fish completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: syft
+  binname: syft-zsh-completion
+  visiblename: syft-zsh-completion
+  version: 1.38.0
+  origversion: 1.38.0-r6
+  status: outdated
+  summary: Zsh completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: syft
+  binname: syft
+  visiblename: syft
+  version: 1.42.4
+  origversion: 1.42.4-r3
+  status: outdated
+  summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: syft
+  binname: syft-bash-completion
+  visiblename: syft-bash-completion
+  version: 1.42.4
+  origversion: 1.42.4-r3
+  status: outdated
+  summary: Bash completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: syft
+  binname: syft-fish-completion
+  visiblename: syft-fish-completion
+  version: 1.42.4
+  origversion: 1.42.4-r3
+  status: outdated
+  summary: Fish completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: syft
+  binname: syft-zsh-completion
+  visiblename: syft-zsh-completion
+  version: 1.42.4
+  origversion: 1.42.4-r3
+  status: outdated
+  summary: Zsh completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: syft
+  binname: syft
+  visiblename: syft
+  version: 1.57.2
+  origversion: 1.57.2-r0
+  status: newest
+  summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: syft
+  binname: syft-bash-completion
+  visiblename: syft-bash-completion
+  version: 1.57.2
+  origversion: 1.57.2-r0
+  status: newest
+  summary: Bash completions for syft
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: syft
+  binname: syft-fish-completion
+  visiblename: syft-fish-completion
+  version: 1.57.2
+  origversion: 1.57.2-r0
+  status: newest
+  summary: Fish completions for syft
   maintainers:
     - michal@polanski.me
   licenses:
@@ -152,267 +421,22 @@
   binnames:
     - syft
   visiblename: syft
-  version: 1.54.1
-  origversion: 1.54.1+ds-0kali1
-  status: outdated
+  version: 1.57.2
+  origversion: 1.57.2+ds-0kali1
+  status: newest
   maintainers:
     - devel@kali.org
     - sophie@kali.org
   categories:
     - golang
-- repo: alpine_3_20
-  subrepo: community
-  srcname: syft
-  binname: syft-bash-completion
-  visiblename: syft-bash-completion
-  version: 1.4.1
-  origversion: 1.4.1-r2
-  status: outdated
-  summary: Bash completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: syft
-  binname: syft-fish-completion
-  visiblename: syft-fish-completion
-  version: 1.4.1
-  origversion: 1.4.1-r2
-  status: outdated
-  summary: Fish completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
+- repo: alpine_3_25
   subrepo: community
   srcname: syft
   binname: syft-zsh-completion
   visiblename: syft-zsh-completion
-  version: 1.4.1
-  origversion: 1.4.1-r2
-  status: outdated
-  summary: Zsh completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: syft
-  binname: syft
-  visiblename: syft
-  version: 1.19.0
-  origversion: 1.19.0-r5
-  status: outdated
-  summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: syft
-  binname: syft-bash-completion
-  visiblename: syft-bash-completion
-  version: 1.19.0
-  origversion: 1.19.0-r5
-  status: outdated
-  summary: Bash completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: syft
-  binname: syft-fish-completion
-  visiblename: syft-fish-completion
-  version: 1.19.0
-  origversion: 1.19.0-r5
-  status: outdated
-  summary: Fish completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: syft
-  binname: syft-zsh-completion
-  visiblename: syft-zsh-completion
-  version: 1.19.0
-  origversion: 1.19.0-r5
-  status: outdated
-  summary: Zsh completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: syft
-  binname: syft
-  visiblename: syft
-  version: 1.31.0
-  origversion: 1.31.0-r4
-  status: outdated
-  summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: syft
-  binname: syft-bash-completion
-  visiblename: syft-bash-completion
-  version: 1.31.0
-  origversion: 1.31.0-r4
-  status: outdated
-  summary: Bash completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: syft
-  binname: syft-fish-completion
-  visiblename: syft-fish-completion
-  version: 1.31.0
-  origversion: 1.31.0-r4
-  status: outdated
-  summary: Fish completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: syft
-  binname: syft-zsh-completion
-  visiblename: syft-zsh-completion
-  version: 1.31.0
-  origversion: 1.31.0-r4
-  status: outdated
-  summary: Zsh completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: syft
-  binname: syft
-  visiblename: syft
-  version: 1.38.0
-  origversion: 1.38.0-r6
-  status: outdated
-  summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: syft
-  binname: syft
-  visiblename: syft
-  version: 1.55.0
-  origversion: 1.55.0-1
-  status: outdated
-  summary: CLI tool and library for generating a Software Bill of Materials from container images and filesystems
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: syft
-  binname: syft-bash-completion
-  visiblename: syft-bash-completion
-  version: 1.38.0
-  origversion: 1.38.0-r6
-  status: outdated
-  summary: Bash completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: syft
-  binname: syft-fish-completion
-  visiblename: syft-fish-completion
-  version: 1.38.0
-  origversion: 1.38.0-r6
-  status: outdated
-  summary: Fish completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: syft
-  binname: syft-zsh-completion
-  visiblename: syft-zsh-completion
-  version: 1.38.0
-  origversion: 1.38.0-r6
-  status: outdated
-  summary: Zsh completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: syft
-  binname: syft
-  visiblename: syft
-  version: 1.42.4
-  origversion: 1.42.4-r3
-  status: outdated
-  summary: Generate a Software Bill of Materials (SBOM) from container images and filesystems
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: syft
-  binname: syft-bash-completion
-  visiblename: syft-bash-completion
-  version: 1.42.4
-  origversion: 1.42.4-r3
-  status: outdated
-  summary: Bash completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: syft
-  binname: syft-fish-completion
-  visiblename: syft-fish-completion
-  version: 1.42.4
-  origversion: 1.42.4-r3
-  status: outdated
-  summary: Fish completions for syft
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: syft
-  binname: syft-zsh-completion
-  visiblename: syft-zsh-completion
-  version: 1.42.4
-  origversion: 1.42.4-r3
-  status: outdated
+  version: 1.57.2
+  origversion: 1.57.2-r0
+  status: newest
   summary: Zsh completions for syft
   maintainers:
     - michal@polanski.me
@@ -455,17 +479,6 @@
   summary: Fish completions for syft
   maintainers:
     - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: syft
-  binname: syft
-  visiblename: syft
-  version: 1.57.2
-  origversion: 1.57.2-1
-  status: newest
-  summary: CLI tool and library for generating a Software Bill of Materials from container images and filesystems
   licenses:
     - Apache-2.0
 - repo: alpine_edge
@@ -566,13 +579,21 @@
   summary: SBOM generator CLI for container images, filesystems and binaries (zsh completions)
   licenses:
     - Apache-2.0
-- repo: chocolatey
-  binname: syft
-  visiblename: Syft
+- repo: debian_14
+  subrepo: forky/main
+  srcname: syft
+  binnames:
+    - syft
+    - golang-github-anchore-syft-dev
+  visiblename: syft
   version: 1.57.2
-  origversion: null
+  origversion: 1.57.2-1
   status: newest
-  summary: A CLI tool and Go library for generating a Software Bill of Materials (SBOM) from container images and filesystems.
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - juan.mendezr@proton.me
+  categories:
+    - golang
 - repo: debian_unstable
   subrepo: sid/main
   srcname: syft
@@ -870,6 +891,39 @@
     - Apache-2
   categories:
     - security
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: syft
+  binname: syft
+  visiblename: syft
+  version: 1.55.0
+  origversion: 1.55.0-1
+  status: outdated
+  summary: CLI tool and library for generating a Software Bill of Materials from container images and filesystems
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: syft
+  binname: syft
+  visiblename: syft
+  version: 1.57.2
+  origversion: 1.57.2-1
+  status: newest
+  summary: CLI tool and library for generating a Software Bill of Materials from container images and filesystems
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: syft
+  binname: syft
+  visiblename: syft
+  version: 1.57.2
+  origversion: 1.57.2-1
+  status: newest
+  summary: CLI tool and library for generating a Software Bill of Materials from container images and filesystems
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_24_05
   srcname: syft
   visiblename: syft
@@ -935,6 +989,19 @@
     - supra4keanu@hotmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: syft
+  visiblename: syft
+  version: 1.57.2
+  origversion: null
+  status: newest
+  summary: CLI tool and library for generating a Software Bill of Materials from container images and filesystems
+  maintainers:
+    - developerguyn@gmail.com
+    - hello+nixpkgs@j-k.io
+    - supra4keanu@hotmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: syft
   visiblename: syft
@@ -979,19 +1046,8 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: syft
-  binname: syft
-  visiblename: syft
-  version: 1.55.0
-  origversion: 1.55.0-1
-  status: outdated
-  summary: CLI tool and library for generating a Software Bill of Materials from container images and filesystems
-  licenses:
-    - Apache-2.0
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: syft
   binnames:
     - syft
@@ -1005,7 +1061,7 @@
   categories:
     - golang
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: syft
   binnames:
     - syft
@@ -1054,6 +1110,21 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
+- repo: raspbian_testing
+  subrepo: main
+  srcname: syft
+  binnames:
+    - syft
+    - golang-github-anchore-syft-dev
+  visiblename: syft
+  version: 1.57.2
+  origversion: 1.57.2-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - juan.mendezr@proton.me
+  categories:
+    - golang
 - repo: scoop
   subrepo: main
   binname: syft
@@ -1080,9 +1151,9 @@
     - syft
     - golang-github-anchore-syft-dev
   visiblename: syft
-  version: 1.54.1
-  origversion: 1.54.1-1
-  status: outdated
+  version: 1.57.2
+  origversion: 1.57.2-1
+  status: newest
   maintainers:
     - team+pkg-go@tracker.debian.org
     - juan.mendezr@proton.me

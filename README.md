@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,036 · **Forks**: 1,112 · **Open issues**: 1,676 · **Contributors**: 306
+- **Stars**: 10,041 · **Forks**: 1,115 · **Open issues**: 1,676 · **Contributors**: 306
 
 ## Totals (cumulative)
 
-- **Releases**: 249 · **Merged PRs**: 3305 · **Open PRs**: 235 · **Closed issues**: 1110 · **Open issues**: 566 · **Commits**: 3727
+- **Releases**: 249 · **Merged PRs**: 3305 · **Open PRs**: 238 · **Closed issues**: 1110 · **Open issues**: 566 · **Commits**: 3727
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 35 | 70 | 5 | 37 | 43 |
-| last60d | 2026-10-09 | 5 | 93 | 108 | 9 | 67 | 99 |
-| 90d | 2026-09-09 | 8 | 181 | 127 | 19 | 77 | 186 |
-| last180d | 2026-06-11 | 14 | 339 | 172 | 50 | 107 | 365 |
-| 360d | 2025-12-13 | 29 | 585 | 205 | 117 | 148 | 586 |
-| last720d | 2024-12-18 | 55 | 1185 | 225 | 222 | 256 | 1208 |
+| 30d | 2026-11-09 | 2 | 35 | 72 | 5 | 37 | 43 |
+| last60d | 2026-10-10 | 5 | 92 | 111 | 9 | 67 | 99 |
+| 90d | 2026-09-10 | 8 | 179 | 130 | 19 | 76 | 186 |
+| last180d | 2026-06-12 | 14 | 337 | 175 | 50 | 106 | 365 |
+| 360d | 2025-12-14 | 29 | 585 | 208 | 117 | 147 | 586 |
+| last720d | 2024-12-19 | 55 | 1183 | 228 | 222 | 256 | 1206 |
 
 ## Release assets
 
@@ -108,7 +108,7 @@ Reported by **92** distros on [repology.org](https://repology.org/project/syft).
 | Debian unstable | `1.57.2` | ✅ latest |
 | Debian 14 | `1.57.2` | ✅ latest |
 | Arch | `1.57.2` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `1.57.2` | ✅ latest |
 | Nix unstable | `1.57.2` | ✅ latest |
 | Void | `1.42.2` | ⚠️ outdated |
 | Alpine edge | `1.57.2` | ✅ latest |
@@ -123,4 +123,4 @@ Install metadata for syft lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:11:27Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:11:11Z._

@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,041 · **Forks**: 1,115 · **Open issues**: 1,676 · **Contributors**: 306
+- **Stars**: 10,043 · **Forks**: 1,115 · **Open issues**: 1,677 · **Contributors**: 306
 
 ## Totals (cumulative)
 
-- **Releases**: 249 · **Merged PRs**: 3305 · **Open PRs**: 238 · **Closed issues**: 1110 · **Open issues**: 566 · **Commits**: 3727
+- **Releases**: 249 · **Merged PRs**: 3305 · **Open PRs**: 242 · **Closed issues**: 1110 · **Open issues**: 567 · **Commits**: 3727
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 35 | 72 | 5 | 37 | 43 |
-| last60d | 2026-10-10 | 5 | 92 | 111 | 9 | 67 | 99 |
-| 90d | 2026-09-10 | 8 | 179 | 130 | 19 | 76 | 186 |
-| last180d | 2026-06-12 | 14 | 337 | 175 | 50 | 106 | 365 |
-| 360d | 2025-12-14 | 29 | 585 | 208 | 117 | 147 | 586 |
-| last720d | 2024-12-19 | 55 | 1183 | 228 | 222 | 256 | 1206 |
+| 30d | 2026-11-10 | 1 | 34 | 74 | 2 | 34 | 43 |
+| last60d | 2026-10-11 | 5 | 92 | 111 | 9 | 68 | 99 |
+| 90d | 2026-09-11 | 8 | 163 | 134 | 19 | 76 | 186 |
+| last180d | 2026-06-13 | 14 | 337 | 179 | 50 | 107 | 365 |
+| 360d | 2025-12-15 | 29 | 582 | 212 | 117 | 147 | 586 |
+| last720d | 2024-12-20 | 55 | 1182 | 232 | 222 | 257 | 1204 |
 
 ## Release assets
 
@@ -99,21 +99,6 @@ Lowest-scoring checks:
 | [syft_1.57.2_windows_arm64.sbom](https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_windows_arm64.sbom) | 282.5 KiB | `native/win/arm64` |
 | [syft_1.57.2_windows_arm64.zip](https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_windows_arm64.zip) | 26.0 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **92** distros on [repology.org](https://repology.org/project/syft). **24** are ✅ on the latest upstream release, **52** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.57.2` | ✅ latest |
-| Debian 14 | `1.57.2` | ✅ latest |
-| Arch | `1.57.2` | ✅ latest |
-| Homebrew | `1.57.2` | ✅ latest |
-| Nix unstable | `1.57.2` | ✅ latest |
-| Void | `1.42.2` | ⚠️ outdated |
-| Alpine edge | `1.57.2` | ✅ latest |
-| openSUSE Tumbleweed | `1.57.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for syft lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `syft` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -123,4 +108,4 @@ Install metadata for syft lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:11:11Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:06:51Z._

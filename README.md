@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,054 · **Forks**: 1,117 · **Open issues**: 1,678 · **Contributors**: 307
+- **Stars**: 10,057 · **Forks**: 1,120 · **Open issues**: 1,680 · **Contributors**: 307
 
 ## Totals (cumulative)
 
-- **Releases**: 249 · **Merged PRs**: 3311 · **Open PRs**: 243 · **Closed issues**: 1112 · **Open issues**: 566 · **Commits**: 3733
+- **Releases**: 249 · **Merged PRs**: 3311 · **Open PRs**: 248 · **Closed issues**: 1112 · **Open issues**: 568 · **Commits**: 3733
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 37 | 73 | 2 | 33 | 49 |
-| last60d | 2026-10-13 | 5 | 90 | 112 | 9 | 66 | 105 |
-| 90d | 2026-09-13 | 8 | 168 | 132 | 19 | 77 | 192 |
-| last180d | 2026-06-15 | 14 | 342 | 180 | 50 | 106 | 371 |
-| 360d | 2025-12-17 | 29 | 584 | 213 | 117 | 146 | 592 |
-| last720d | 2024-12-22 | 55 | 1188 | 233 | 223 | 257 | 1210 |
+| 30d | 2026-11-13 | 1 | 32 | 77 | 2 | 33 | 32 |
+| last60d | 2026-10-14 | 5 | 89 | 116 | 9 | 67 | 98 |
+| 90d | 2026-09-14 | 8 | 163 | 137 | 19 | 79 | 178 |
+| last180d | 2026-06-16 | 14 | 338 | 184 | 50 | 108 | 353 |
+| 360d | 2025-12-18 | 29 | 584 | 218 | 116 | 148 | 584 |
+| last720d | 2024-12-23 | 55 | 1185 | 238 | 223 | 259 | 1210 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for syft lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:12:50Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:54:42Z._

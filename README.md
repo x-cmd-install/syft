@@ -14,12 +14,12 @@ x install syft
 
 ## Code insight
 
-Total: **832,104** lines of code across **1739** files in the top 5 languages.
+Total: **832,311** lines of code across **1739** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 592,162 | 0 | 4 | 262 |
-| Go | 198,046 | 16,684 | 24,007 | 1308 |
+| Json | 592,318 | 0 | 4 | 262 |
+| Go | 198,097 | 16,686 | 24,018 | 1308 |
 | Xml | 27,749 | 261 | 186 | 44 |
 | Yaml | 8,289 | 185 | 561 | 92 |
 | Sh | 1,752 | 356 | 532 | 33 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,062 · **Forks**: 1,121 · **Open issues**: 1,681 · **Contributors**: 307
+- **Stars**: 10,067 · **Forks**: 1,128 · **Open issues**: 1,683 · **Contributors**: 307
 
 ## Totals (cumulative)
 
-- **Releases**: 249 · **Merged PRs**: 3312 · **Open PRs**: 251 · **Closed issues**: 1112 · **Open issues**: 569 · **Commits**: 3734
+- **Releases**: 249 · **Merged PRs**: 3313 · **Open PRs**: 257 · **Closed issues**: 1112 · **Open issues**: 571 · **Commits**: 3735
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 32 | 81 | 2 | 33 | 33 |
-| last60d | 2026-10-15 | 5 | 89 | 121 | 9 | 68 | 99 |
-| 90d | 2026-09-15 | 8 | 163 | 141 | 18 | 80 | 179 |
-| last180d | 2026-06-17 | 14 | 338 | 189 | 49 | 109 | 354 |
-| 360d | 2025-12-19 | 29 | 582 | 221 | 116 | 149 | 585 |
-| last720d | 2024-12-24 | 55 | 1186 | 241 | 223 | 260 | 1207 |
+| 30d | 2026-11-15 | 1 | 33 | 83 | 2 | 33 | 34 |
+| last60d | 2026-10-16 | 5 | 85 | 126 | 9 | 67 | 100 |
+| 90d | 2026-09-16 | 8 | 163 | 147 | 18 | 82 | 180 |
+| last180d | 2026-06-18 | 14 | 338 | 193 | 48 | 111 | 355 |
+| 360d | 2025-12-20 | 29 | 582 | 227 | 116 | 151 | 586 |
+| last720d | 2024-12-25 | 55 | 1187 | 247 | 223 | 262 | 1208 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for syft lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:51:56Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:10:44Z._

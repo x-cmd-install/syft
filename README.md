@@ -14,12 +14,12 @@ x install syft
 
 ## Code insight
 
-Total: **832,493** lines of code across **1739** files in the top 5 languages.
+Total: **832,682** lines of code across **1740** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 592,318 | 0 | 4 | 262 |
-| Go | 198,279 | 16,700 | 24,032 | 1308 |
+| Go | 198,468 | 16,716 | 24,051 | 1309 |
 | Xml | 27,749 | 261 | 186 | 44 |
 | Yaml | 8,289 | 185 | 561 | 92 |
 | Sh | 1,752 | 356 | 532 | 33 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.58.0` (2026-12-16)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 10,084 · **Forks**: 1,133 · **Open issues**: 1,684 · **Contributors**: 308
+- **Stars**: 10,094 · **Forks**: 1,135 · **Open issues**: 1,691 · **Contributors**: 308
 
 ## Totals (cumulative)
 
-- **Releases**: 250 · **Merged PRs**: 3320 · **Open PRs**: 255 · **Closed issues**: 1113 · **Open issues**: 571 · **Commits**: 3742
+- **Releases**: 250 · **Merged PRs**: 3328 · **Open PRs**: 258 · **Closed issues**: 1113 · **Open issues**: 578 · **Commits**: 3750
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 36 | 78 | 2 | 25 | 41 |
-| last60d | 2026-10-19 | 6 | 90 | 118 | 10 | 65 | 107 |
-| 90d | 2026-09-19 | 8 | 162 | 145 | 17 | 82 | 187 |
-| last180d | 2026-06-21 | 15 | 342 | 191 | 49 | 111 | 362 |
-| 360d | 2025-12-23 | 29 | 586 | 225 | 116 | 151 | 593 |
-| last720d | 2024-12-28 | 56 | 1191 | 245 | 224 | 262 | 1215 |
+| 30d | 2026-11-19 | 1 | 44 | 81 | 2 | 34 | 49 |
+| last60d | 2026-10-20 | 5 | 98 | 120 | 10 | 74 | 115 |
+| 90d | 2026-09-20 | 8 | 170 | 148 | 16 | 92 | 195 |
+| last180d | 2026-06-22 | 15 | 342 | 194 | 49 | 121 | 370 |
+| 360d | 2025-12-24 | 29 | 590 | 228 | 116 | 161 | 601 |
+| last720d | 2024-12-29 | 56 | 1199 | 248 | 224 | 269 | 1223 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for syft lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:45:11Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:39:12Z._

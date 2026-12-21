@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.58.0` (2026-12-16)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-20
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 10,095 · **Forks**: 1,136 · **Open issues**: 1,692 · **Contributors**: 308
+- **Stars**: 10,101 · **Forks**: 1,138 · **Open issues**: 1,692 · **Contributors**: 308
 
 ## Totals (cumulative)
 
-- **Releases**: 250 · **Merged PRs**: 3328 · **Open PRs**: 261 · **Closed issues**: 1113 · **Open issues**: 579 · **Commits**: 3750
+- **Releases**: 250 · **Merged PRs**: 3329 · **Open PRs**: 264 · **Closed issues**: 1113 · **Open issues**: 579 · **Commits**: 3751
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 37 | 81 | 2 | 35 | 49 |
-| last60d | 2026-10-21 | 5 | 97 | 122 | 9 | 74 | 115 |
-| 90d | 2026-09-21 | 8 | 167 | 149 | 16 | 92 | 195 |
-| last180d | 2026-06-23 | 15 | 342 | 197 | 48 | 122 | 370 |
-| 360d | 2025-12-25 | 29 | 589 | 231 | 116 | 162 | 601 |
-| last720d | 2024-12-30 | 56 | 1196 | 251 | 224 | 270 | 1223 |
+| 30d | 2026-11-21 | 1 | 38 | 83 | 1 | 35 | 41 |
+| last60d | 2026-10-22 | 5 | 98 | 125 | 9 | 72 | 100 |
+| 90d | 2026-09-22 | 8 | 167 | 151 | 15 | 91 | 182 |
+| last180d | 2026-06-24 | 15 | 339 | 200 | 45 | 122 | 358 |
+| 360d | 2025-12-26 | 29 | 590 | 234 | 114 | 161 | 602 |
+| last720d | 2024-12-31 | 56 | 1197 | 254 | 224 | 269 | 1224 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for syft lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:26:06Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:58:47Z._

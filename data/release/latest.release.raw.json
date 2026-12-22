@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2690,
       "digest": "sha256:a94f819d0e94353788e5bb7e2db941e65feba80d418d6ac6a2b0964e7c5a63cd",
-      "download_count": 78084,
+      "download_count": 102730,
       "created_at": "2026-12-16T19:39:50Z",
       "updated_at": "2026-12-16T19:39:50Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9973,
       "digest": "sha256:58096bbd8ece7003620192ab3b4215f2b3f3672cacf2e7c9ca9d9e3ded0b959f",
-      "download_count": 5205,
+      "download_count": 6529,
       "created_at": "2026-12-16T19:39:50Z",
       "updated_at": "2026-12-16T19:39:50Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_checksums.txt.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 281194,
       "digest": "sha256:9578aef6bbe8f93513deaea95c5e94b5e5a2ae8daf426c82471cb3eb6b1c7a23",
-      "download_count": 30,
+      "download_count": 35,
       "created_at": "2026-12-16T19:39:49Z",
       "updated_at": "2026-12-16T19:39:49Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_amd64.sbom"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 31266177,
       "digest": "sha256:2c9a9b71cc4437e3cf32a4f1ff05867cb4afc8a8f7fa93ee1dc4dcd6de632cc4",
-      "download_count": 558,
+      "download_count": 685,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:53Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 281196,
       "digest": "sha256:8ffc8087ab9cd679e071095188ba4cec085249d7156c9503fda84c9571b4c6b1",
-      "download_count": 35,
+      "download_count": 39,
       "created_at": "2026-12-16T19:39:49Z",
       "updated_at": "2026-12-16T19:39:49Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_arm64.sbom"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 28497959,
       "digest": "sha256:24818be31c9473ad791e80802412e0942da8a2747facb53432b0c3053a699053",
-      "download_count": 1832,
+      "download_count": 2548,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:57Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 31772666,
       "digest": "sha256:3ab35d152de55f3a76a48deda327e3a8c81aa7a18897e031a840d659a4ae5009",
-      "download_count": 508,
+      "download_count": 607,
       "created_at": "2026-12-16T19:39:48Z",
       "updated_at": "2026-12-16T19:39:53Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_amd64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 31696421,
       "digest": "sha256:d26761cfdea255b4416f79050452c5c17c7a0e14fba10d34ab7b6d7687d23d77",
-      "download_count": 258,
+      "download_count": 314,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:47Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_amd64.rpm"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 305041,
       "digest": "sha256:bffa13417915ec8fe37be7f63c764f8928cd307f4cd1a85353487d5cf9c830fc",
-      "download_count": 70,
+      "download_count": 85,
       "created_at": "2026-12-16T19:39:49Z",
       "updated_at": "2026-12-16T19:39:49Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_amd64.sbom"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 31785991,
       "digest": "sha256:8bf6b1b9f1cd0b9eaca595f8f4b45f5d2815850a5b0f78d31fac0023772d24e8",
-      "download_count": 83583,
+      "download_count": 111861,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:48Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_amd64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 28890674,
       "digest": "sha256:2883b5c37194b539ab325c89c08c7be3ce8c5f080618e7550ebb818205b93ef3",
-      "download_count": 116,
+      "download_count": 140,
       "created_at": "2026-12-16T19:39:45Z",
       "updated_at": "2026-12-16T19:39:49Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_arm64.deb"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 28735312,
       "digest": "sha256:bc9aad19ef154cf63ff9f2fee401f6287f6ce7568fb3556454aa1cdbe135a7cc",
-      "download_count": 83,
+      "download_count": 96,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:49Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_arm64.rpm"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 305043,
       "digest": "sha256:45b4919a9616c3e7bfe2dd8763a950664ef3d25f2d46289f9d1b21a5feec5b98",
-      "download_count": 29,
+      "download_count": 35,
       "created_at": "2026-12-16T19:39:49Z",
       "updated_at": "2026-12-16T19:39:49Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_arm64.sbom"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 28895079,
       "digest": "sha256:3d9c44f7ce58599d3bd81461dfec1db79d0df5590485376831b079896448b1e2",
-      "download_count": 10015,
+      "download_count": 12694,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:47Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_arm64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 28929730,
       "digest": "sha256:10fda3261e8f109ad96e96fad1b8872bc57adab1243451f66df0ad3b2553b9f3",
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:48Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_ppc64le.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 28773516,
       "digest": "sha256:fb2d6b4d28f7a15dc3f443d732134ece0a4c40ad3f6bc0859cf0bdfd8ea8fc55",
-      "download_count": 27,
+      "download_count": 31,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:47Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_ppc64le.rpm"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 305645,
       "digest": "sha256:e0f392e954cff7ad22b391a152e6fe94bbdf80662c534aedd0f87e089602aba9",
-      "download_count": 22,
+      "download_count": 24,
       "created_at": "2026-12-16T19:39:49Z",
       "updated_at": "2026-12-16T19:39:49Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_ppc64le.sbom"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 28942514,
       "digest": "sha256:3a106fd587ddba35637058dc13519be2629437c55276f88a1e75070a419d36d9",
-      "download_count": 99,
+      "download_count": 126,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:48Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_ppc64le.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 30352590,
       "digest": "sha256:2fb73e542522105123a343e54d96f3860bbd6d9604e24237b0f6f0f3d13e159e",
-      "download_count": 23,
+      "download_count": 25,
       "created_at": "2026-12-16T19:39:47Z",
       "updated_at": "2026-12-16T19:39:54Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_riscv64.deb"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 30217798,
       "digest": "sha256:a5c2b42fdb5c2df157afb6275490a4a0630c03adc49cdf2161fdc366081bf8a4",
-      "download_count": 23,
+      "download_count": 25,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:50Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_riscv64.rpm"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 304621,
       "digest": "sha256:82182e0ffa4c79f40a3430ccdaf58d8fe20237d22fd0fe414bca112578fe81f6",
-      "download_count": 20,
+      "download_count": 22,
       "created_at": "2026-12-16T19:39:49Z",
       "updated_at": "2026-12-16T19:39:49Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_riscv64.sbom"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 30361759,
       "digest": "sha256:fb59706e65b757391907eeb6673a85b133181f8454df8756776a6a1fa229ba97",
-      "download_count": 21,
+      "download_count": 24,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:48Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_riscv64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 30652216,
       "digest": "sha256:64c993fa7a14ef2b8b5d5f0439683fab9446e8897fa273854565c432a96f257d",
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2026-12-16T19:39:49Z",
       "updated_at": "2026-12-16T19:39:50Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_s390x.deb"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 30558052,
       "digest": "sha256:2bc25bfcc01ec157851a216aa35c9891a3397ba7ffbd0978152ae6d9e973614c",
-      "download_count": 23,
+      "download_count": 25,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:48Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_s390x.rpm"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 305010,
       "digest": "sha256:2e8f39850b5270037b38479fb0496d67314843f923451d712fd1fbe6e32d2eb1",
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2026-12-16T19:39:49Z",
       "updated_at": "2026-12-16T19:39:50Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_s390x.sbom"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 30660712,
       "digest": "sha256:fa4a343e1f6c9f221fa6135120922a1bc5e9a0d1248c74ecd3cc5a56531bf56b",
-      "download_count": 93,
+      "download_count": 119,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:48Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_s390x.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 290037,
       "digest": "sha256:1b5d89152d5c1e01342ba9ce02a8ca293ebf4a3f407c44359a3d6ebcbac7f945",
-      "download_count": 50,
+      "download_count": 61,
       "created_at": "2026-12-16T19:39:49Z",
       "updated_at": "2026-12-16T19:39:49Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_amd64.sbom"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 30624992,
       "digest": "sha256:ded1dc54ffa38b527ec49d075ae3725ed1b772582c0388a848cfdaebbae73d5f",
-      "download_count": 4062,
+      "download_count": 5326,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:47Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_amd64.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 290039,
       "digest": "sha256:98e59d3ab5ce62a6d9907f51169202dbfa84e1c69371c586a43b349f9a1904b0",
-      "download_count": 25,
+      "download_count": 28,
       "created_at": "2026-12-16T19:39:49Z",
       "updated_at": "2026-12-16T19:39:49Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_arm64.sbom"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 27454030,
       "digest": "sha256:3e22ca65ced65243dcad2002f8e2b80b705aa8666c80d22fde418c83fe179254",
-      "download_count": 202,
+      "download_count": 256,
       "created_at": "2026-12-16T19:39:44Z",
       "updated_at": "2026-12-16T19:39:48Z",
       "browser_download_url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_arm64.zip"

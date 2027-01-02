@@ -42,27 +42,27 @@ x install syft
 ## 发布
 
 - **最新版本**: `v1.58.0` (2026-12-16)
-- **最近提交**: 2026-12-28
+- **最近提交**: 2027-01-01
 - **Release 含资产**: 30 个
 
 ## 流行度
 
-- **Star**: 10,160 · **Fork**: 1,178 · **开放 issue**: 1,697 · **贡献者**: 308
+- **Star**: 10,164 · **Fork**: 1,186 · **开放 issue**: 1,700 · **贡献者**: 308
 
 ## 累计统计
 
-- **发布数**: 250 · **已合并 PR**: 3342 · **开放 PR**: 303 · **已关闭 issue**: 1116 · **开放 issue**: 581 · **提交数**: 3764
+- **发布数**: 250 · **已合并 PR**: 3346 · **开放 PR**: 309 · **已关闭 issue**: 1116 · **开放 issue**: 584 · **提交数**: 3768
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 41 | 98 | 0 | 27 | 44 |
-| last60d | 2026-11-02 | 5 | 80 | 152 | 9 | 69 | 93 |
-| 90d | 2026-10-03 | 7 | 141 | 190 | 13 | 91 | 157 |
-| last180d | 2026-07-05 | 14 | 335 | 238 | 45 | 121 | 355 |
-| 360d | 2026-01-06 | 29 | 586 | 273 | 112 | 163 | 592 |
-| last720d | 2025-01-11 | 56 | 1194 | 293 | 224 | 265 | 1221 |
+| 30d | 2026-12-03 | 1 | 45 | 104 | 0 | 29 | 48 |
+| last60d | 2026-11-03 | 4 | 82 | 156 | 8 | 70 | 97 |
+| 90d | 2026-10-04 | 7 | 145 | 196 | 13 | 94 | 161 |
+| last180d | 2026-07-06 | 14 | 337 | 245 | 45 | 124 | 359 |
+| 360d | 2026-01-07 | 29 | 588 | 279 | 112 | 165 | 596 |
+| last720d | 2025-01-12 | 56 | 1197 | 299 | 224 | 268 | 1225 |
 
 ## Release 资产
 
@@ -99,21 +99,6 @@ x install syft
 | [syft_1.58.0_windows_arm64.sbom](https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_arm64.sbom) | 283.2 KiB | `native/win/arm64` |
 | [syft_1.58.0_windows_arm64.zip](https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_windows_arm64.zip) | 26.2 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/syft) 上共有 **92** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**66** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.57.2` | ⚠️ outdated |
-| Debian 14 | `1.57.2` | ⚠️ outdated |
-| Arch | `1.57.2` | ⚠️ outdated |
-| Homebrew | `1.58.0` | ✅ latest |
-| Nix unstable | `1.58.0` | ✅ latest |
-| Void | `1.42.2` | ⚠️ outdated |
-| Alpine edge | `1.57.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.58.0` | ✅ latest |
-
 ## 改进这些数据
 
 syft 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `syft` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -123,4 +108,4 @@ syft 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:22:53Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:53:28Z._
